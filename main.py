@@ -7,9 +7,9 @@ from aiogram.types import Message, ReplyKeyboardMarkup, KeyboardButton
 from aiogram.filters import CommandStart
 from dotenv import load_dotenv
 
-load_dotenv()
+from config import BOT_TOKEN
 
-TOKEN = os.getenv("BOT_TOKEN")
+TOKEN = BOT_TOKEN
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
