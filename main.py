@@ -11,7 +11,7 @@ from config import BOT_TOKEN
 
 TOKEN = BOT_TOKEN
 
-bot = Bot(token=TOKEN)
+bot = Bot(token=9176728482:AAGEnZ_V3F6nXnMh0jPj26f5JVIQ4wY4iZE)
 dp = Dispatcher()
 
 keyboard = ReplyKeyboardMarkup(
